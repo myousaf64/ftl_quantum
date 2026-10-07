@@ -1,0 +1,18 @@
+# Subject material downloaded from intra. Never part of the turn-in.
+subject.pdf
+meta.json
+resources/
+
+# Local-only helpers. The subject says tests are not submitted.
+notes/
+tester.py
+tester_*.py
+
+# Python runtime artefacts
+.venv/
+__pycache__/
+*.pyc
+
+# IBM Quantum credentials
+.env
+*.png
